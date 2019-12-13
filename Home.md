@@ -10,7 +10,7 @@ Idea Proposal
 
 Calendar
 
-Product Backlog Google Docs du Product Backlog (cahier des charges ecrit avec des user stories)
+[Product Backlog Google Docs du Product Backlog (cahier des charges ecrit avec des user stories)](https://docs.google.com/spreadsheets/d/1RpQM0LQ_uC7kI3Ia4bn7F5XeycB5crqQGalIwZ5Nvic/edit#gid=8)
 
 Architecture & Design
 
@@ -40,8 +40,4 @@ Poster
 
 Tools
 
- Pages 1
-Find a Page…
-Home
-Clone this wiki locally
-https://github.com/scharffc/team11.wiki.git
+
