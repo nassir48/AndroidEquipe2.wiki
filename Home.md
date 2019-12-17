@@ -5,6 +5,7 @@ Team
 App description
 
 Idea Proposal
+[idea proposal](https://docs.google.com/document/d/1GbglMcKToxeuiMxZLLVokB2AFdi2CkZDDPvp7Tfr89o/edit?usp=sharing)
 
 (including the testing of the idea, the persona etc.)
 
