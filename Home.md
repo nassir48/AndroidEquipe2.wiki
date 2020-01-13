@@ -15,7 +15,7 @@ Product Backlog
 [Google Docs du Product Backlog (cahier des charges ecrit avec des user stories)](https://docs.google.com/spreadsheets/d/1RpQM0LQ_uC7kI3Ia4bn7F5XeycB5crqQGalIwZ5Nvic/edit#gid=8)
 
 Architecture & Design
-![localisation](C:/Users/PC/Pictures/localisation.png)
+![localisation](C:\Users\PC\Pictures\localisation.png)
 Content
 
 Sprint 1
