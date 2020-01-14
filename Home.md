@@ -15,7 +15,12 @@ Product Backlog
 [Google Docs du Product Backlog (cahier des charges ecrit avec des user stories)](https://docs.google.com/spreadsheets/d/1RpQM0LQ_uC7kI3Ia4bn7F5XeycB5crqQGalIwZ5Nvic/edit#gid=8)
 
 Architecture & Design
-![](file:///C:/Users/PC/Pictures/localisation.PNG)
+
+![page d'accueil](https://github.com/nassir48/Developpement_mobile/blob/master/image/page%20accueil.PNG)
+![reservation](https://github.com/nassir48/Developpement_mobile/blob/master/image/reservation.PNG)
+![paiement](https://github.com/nassir48/Developpement_mobile/blob/master/image/paiement.PNG)
+![recu](https://github.com/nassir48/Developpement_mobile/blob/master/image/recu.PNG)
+![localisation](https://github.com/nassir48/Developpement_mobile/blob/master/image/localisation.PNG)
 Content
 
 Sprint 1
