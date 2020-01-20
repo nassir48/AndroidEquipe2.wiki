@@ -36,7 +36,7 @@ Sprint 3 - 3 février au 10 février
 
 * Sprint planning
 
-Sprint goal : US 1, 2 et 7
+Sprint goal : US 1 (Reservation du passager), 2 (Option de reservation) et 7 (Connexion de l'administrateur)
 
 * Scrum
 * Sprint demo - video and apk (or equivalent)
