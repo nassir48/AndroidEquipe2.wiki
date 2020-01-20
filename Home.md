@@ -36,7 +36,7 @@ Sprint 3 - 3 février au 10 février
 
 * Sprint planning
 
-Sprint goal : US ???
+Sprint goal : US 1, 2 et 7
 
 * Scrum
 * Sprint demo - video and apk (or equivalent)
