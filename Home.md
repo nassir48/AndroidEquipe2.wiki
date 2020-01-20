@@ -18,6 +18,8 @@ Sprint 2 - 27 janvier au 3 février
 
 Sprint 3 - 3 février au 10 février
 
+10 heures / semaine / personne
+
 # Product Backlog 
 
 [Ici](https://docs.google.com/spreadsheets/d/1RpQM0LQ_uC7kI3Ia4bn7F5XeycB5crqQGalIwZ5Nvic/edit#gid=8)
@@ -26,7 +28,6 @@ Sprint 3 - 3 février au 10 février
 
 [Ici](https://github.com/nassir48/AndroidEquipe2/wiki/Architecture-&-Design)
 
-
 # Contenu
 
 # Process
@@ -34,6 +35,9 @@ Sprint 3 - 3 février au 10 février
 ## Sprint 1
 
 * Sprint planning
+
+Sprint goal : US ???
+
 * Scrum
 * Sprint demo - video and apk (or equivalent)
 * Spring retrospective
