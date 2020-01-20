@@ -1,6 +1,6 @@
 App name: GoByTER 
 
-Team: MMA
+Team: 2
 
 App description: Avec GoByTER, tu peux voyager de Dakar à Diamniadio voire à AIBD à un prix accessible et en toute sécurité en train. Découvre de nouvelles villes, rends visite à tes amis et ta famille aussi souvent que tu veux et pars l’esprit léger en voyage. Réserve simplement tes billets via l’application,localise les arrêts et recharge ton compte,  monte à bord du train et apprécie le voyage !
 
