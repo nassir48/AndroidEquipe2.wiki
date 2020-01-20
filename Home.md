@@ -50,21 +50,7 @@ En ligne sur Slack
 
 * Sprint retrospective
 
-US implantees : 
-
-Nombre de US implantees versus plannifiees : 
-
-Quels sont les problemes rencontres par l'equipe ?
-
-Qu'est-ce que l'equipe fait bien ?
-
-Qu'est-ce que l'equipe devrait ameliorer ?
-
-Qualite du Product Backlog 
-
-Burndown chart du sprint
-
-Statistics de GitHub
+[Ici]()
 
 ## Sprint 2
 
