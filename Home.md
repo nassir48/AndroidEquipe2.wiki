@@ -50,7 +50,7 @@ En ligne sur Slack
 
 * Sprint retrospective
 
-[Ici]()
+[Ici](https://github.com/nassir48/AndroidEquipe2/wiki/Sprint-1-Retrospective)
 
 ## Sprint 2
 
