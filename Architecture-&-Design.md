@@ -1,1 +1,5 @@
-Ar
+![page d'accueil](https://github.com/nassir48/Developpement_mobile/blob/master/image/page%20accueil.PNG)
+![reservation](https://github.com/nassir48/Developpement_mobile/blob/master/image/reservation.PNG)
+![paiement](https://github.com/nassir48/Developpement_mobile/blob/master/image/paiement.PNG)
+![recu](https://github.com/nassir48/Developpement_mobile/blob/master/image/recu.PNG)
+![localisation](https://github.com/nassir48/Developpement_mobile/blob/master/image/localisation.PNG)
