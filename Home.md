@@ -22,21 +22,23 @@ Avec GoByTER, tu peux voyager de Dakar à Diamniadio voire à l'AIBD à un prix 
 
 # Contenu
 
-# Sprint 1
+# Process
+
+## Sprint 1
 
 * Sprint planning
 * Scrum
 * Sprint demo - video and apk (or equivalent)
 * Spring retrospective
 
-# Sprint 2
+## Sprint 2
 
 * Sprint planning
 * Scrum
 * Sprint demo - video and apk (or equivalent)
 * Spring retrospective
 
-# Sprint 3
+## Sprint 3
 
 * Sprint planning
 * Scrum
