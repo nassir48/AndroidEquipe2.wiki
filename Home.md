@@ -12,6 +12,10 @@ Avec GoByTER, tu peux voyager de Dakar à Diamniadio voire à l'AIBD à un prix 
 
 # Calendar
 
+Sprint 1 - 20 janvier au 27 janvier
+Sprint 2 - 27 janvier au 3 février
+Sprint 3 - 3 février au 10 février
+
 # Product Backlog 
 
 [Ici](https://docs.google.com/spreadsheets/d/1RpQM0LQ_uC7kI3Ia4bn7F5XeycB5crqQGalIwZ5Nvic/edit#gid=8)
