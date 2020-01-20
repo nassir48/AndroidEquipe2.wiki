@@ -18,13 +18,7 @@ Avec GoByTER, tu peux voyager de Dakar à Diamniadio voire à l'AIBD à un prix 
 
 # Architecture & Design
 
-
-
-![page d'accueil](https://github.com/nassir48/Developpement_mobile/blob/master/image/page%20accueil.PNG)
-![reservation](https://github.com/nassir48/Developpement_mobile/blob/master/image/reservation.PNG)
-![paiement](https://github.com/nassir48/Developpement_mobile/blob/master/image/paiement.PNG)
-![recu](https://github.com/nassir48/Developpement_mobile/blob/master/image/recu.PNG)
-![localisation](https://github.com/nassir48/Developpement_mobile/blob/master/image/localisation.PNG)
+[Ici](https://github.com/nassir48/AndroidEquipe2/wiki/Architecture-&-Design)
 
 # Contenu
 
