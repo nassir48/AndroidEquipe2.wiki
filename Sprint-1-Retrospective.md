@@ -1,16 +1,24 @@
 Sprint goal :
 
-US implantees : 
+US implantées : US1, US2, US7
 
-Nombre de US implantees versus plannifiees : 
+Nombre de US implantées versus planifiées : 3/3
+ 
+Quels sont les problèmes rencontres par l’équipe ?
 
-Quels sont les problemes rencontres par l'equipe ?
+ Manque de maîtrise de l'outil github
 
-Qu'est-ce que l'equipe fait bien ?
+Qu'est-ce que l’équipe fait bien ?
 
-Qu'est-ce que l'equipe devrait ameliorer ?
+Design et codage
 
-Qualite et evolution du Product Backlog :
+Qu'est-ce que l’équipe devrait améliorer ?
+
+Le travail à distance sur github
+
+Qualité et évolution du Product Backlog :
+
+
 
 Burndown chart :
 
