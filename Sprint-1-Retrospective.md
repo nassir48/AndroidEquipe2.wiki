@@ -18,7 +18,9 @@ Le travail à distance sur github
 
 Qualité et évolution du Product Backlog :
 
+Le product backlog est plus ou moins complet car il décris presque tous les taches des utilisateurs et il est intact pour 
 
+l'instant
 
 Burndown chart :
 
