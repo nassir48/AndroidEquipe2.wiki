@@ -24,4 +24,6 @@ l'instant
 
 Burndown chart :
 
+![](https://github.com/nassir48/AndroidEquipe2/blob/master/burn%20downs%20chart.PNG)
+
 Statistics de GitHub :
