@@ -4,7 +4,7 @@
 
 # Description
 
-Avec GoByTER, tu peux voyager de Dakar à Diamniadio voire à l'AIBD à un prix accessible et en toute sécurité en train. Découvres de nouvelles villes, rends visite à tes amis et ta famille aussi souvent que tu veux, et pars en voyage. Réserves simplement tes billets via l’application, localises les arrêts, montes à bord du train et apprécies le voyage !
+Avec GoByTER, tu peux voyager en train de Dakar à Diamniadio, voire à l'AIBD à un prix accessible et en toute sécurité. Découvres de nouvelles villes, rends visite à tes amis et ta famille aussi souvent que tu veux, et pars en voyage. Réserves simplement tes billets, localises les arrêts, montes à bord du train et apprécies le voyage !
 
 # Proposition d'idée
 
