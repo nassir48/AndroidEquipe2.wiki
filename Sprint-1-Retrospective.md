@@ -26,4 +26,4 @@ Le product backlog est plus ou moins complet car il décrit presque toutes les t
 
 **Statistics de GitHub**
 
-https://github.com/nassir48/Developpement_mobile/blob/master/Screen%20Shot%202020-01-27%20at%2010.57.37%20AM.png
+![](https://github.com/nassir48/Developpement_mobile/blob/master/Screen%20Shot%202020-01-27%20at%2010.57.37%20AM.png)
