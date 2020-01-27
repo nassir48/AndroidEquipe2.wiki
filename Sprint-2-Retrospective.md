@@ -12,6 +12,6 @@
 
 **Qualité et évolution du Product Backlog**
 
-**Burndown chart **
+**Burndown chart**
 
 **Statistics de GitHub**
