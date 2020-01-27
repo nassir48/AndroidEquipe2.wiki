@@ -63,7 +63,9 @@ Sprint goal : US 4 (Localisation), 5 (Option localisation) et 6 (Génerer ticket
 * Sprint demo - video and apk (or equivalent)
 
 
-* Spring retrospective
+* Sprint 2 retrospective
+
+[Ici](https://github.com/nassir48/AndroidEquipe2/wiki/Sprint-2-Retrospective)
 
 ## Sprint 3
 
