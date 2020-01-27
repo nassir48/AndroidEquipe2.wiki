@@ -1,29 +1,28 @@
-Sprint goal :
+**Sprint goal :** US1, US2, US7
 
-US implantées : US1, US2, US7
+**US implantées :** US1, US2, US7
 
-Nombre de US implantées versus planifiées : 3/3
+**Nombre de US implantées versus planifiées :** 3/3
  
-Quels sont les problèmes rencontres par l’équipe ?
+**Quels sont les problèmes rencontres par l’équipe ?**
 
- Manque de maîtrise de l'outil github
+Manque de maîtrise de l'outil github
 
-Qu'est-ce que l’équipe fait bien ?
+**Qu'est-ce que l’équipe fait bien ?**
 
 Design et codage
 
-Qu'est-ce que l’équipe devrait améliorer ?
+**Qu'est-ce que l’équipe devrait améliorer ?**
 
 Le travail à distance sur github
 
-Qualité et évolution du Product Backlog :
+**Qualité et évolution du Product Backlog**
 
-Le product backlog est plus ou moins complet car il décris presque tous les taches des utilisateurs et il est intact pour 
+Le product backlog est plus ou moins complet car il décrit presque toutes les taches des utilisateurs et il est intact pour l'instant
 
-l'instant
-
-Burndown chart :
+**Burndown chart **
 
 ![](https://github.com/nassir48/AndroidEquipe2/blob/master/burn%20downs%20chart.PNG)
 
-Statistics de GitHub :
+**Statistics de GitHub**
+
