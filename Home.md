@@ -48,7 +48,7 @@ En ligne sur Slack
 
 [apk](https://github.com/nassir48/Developpement_mobile/blob/master/app-debug.apk)
 
-[video](https://www.youtube.com/watch?v=ikuahhDDjo8)
+[video](https://youtu.be/bkBxRgYfW_Y)
 
 * Sprint retrospective
 
