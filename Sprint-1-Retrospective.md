@@ -20,7 +20,7 @@ Le travail à distance sur github
 
 Le product backlog est plus ou moins complet car il décrit presque toutes les taches des utilisateurs et il est intact pour l'instant
 
-**Burndown chart **
+**Burndown chart**
 
 ![](https://github.com/nassir48/AndroidEquipe2/blob/master/burn%20downs%20chart.PNG)
 
