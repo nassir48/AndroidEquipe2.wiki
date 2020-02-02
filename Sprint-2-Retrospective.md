@@ -1,6 +1,6 @@
 **Sprint goal :** 
 
- US 4 (Localisation), US5 (Option localisation) et US6 (Génerer ticket)**US implantées :** 
+ US 4 (Localisation), US5 (Option localisation) et US6 (Générer ticket)**US implantées :** 
 
 **Nombre de US implantées versus planifiées :** 
 
@@ -8,9 +8,9 @@
 
 **Quels sont les problèmes rencontres par l’équipe ?**
 
-Acces a l'internet
+Accès à l'internet
 
-Familirisation des APIs
+Familiarisation des APIs
 
 **Qu'est-ce que l’équipe fait bien ?**
 
@@ -33,3 +33,4 @@ Le product backlog est plus ou moins complet car il décrit presque toutes les t
 **Burndown chart**
 
 **Statistics de GitHub**
+
