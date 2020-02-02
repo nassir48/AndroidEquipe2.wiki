@@ -33,4 +33,4 @@ Le product backlog est plus ou moins complet car il décrit presque toutes les t
 **Burndown chart**
 
 **Statistics de GitHub**
-
+![](https://github.com/nassir48/AndroidEquipe2/blob/master/stat.PNG)
