@@ -28,6 +28,7 @@ Faire des renseignements au niveau de la direction du Ter
 
 **Qualité et évolution du Product Backlog**
 
+Le product backlog est plus ou moins complet car il décrit presque toutes les taches des utilisateurs et il est intact pour l'instant
 
 **Burndown chart**
 
