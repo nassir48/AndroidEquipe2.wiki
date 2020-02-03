@@ -64,6 +64,7 @@ Sprint goal : US 4 (Localisation), US5 (Option localisation) et US6 (Génerer ti
 En ligne sur Slack
 * Sprint demo - video and apk (or equivalent)
 
+[APK](https://github.com/Rjal95/mobiledev/blob/master/app-debug.apk)
 
 * Sprint 2 retrospective
 
