@@ -66,6 +66,9 @@ En ligne sur Slack
 
 [APK](https://github.com/Rjal95/mobiledev/blob/master/app-debug.apk)
 
+[Video](https://youtu.be/RGvj3wdQsCI)
+
+
 * Sprint 2 retrospective
 
 [Ici](https://github.com/nassir48/AndroidEquipe2/wiki/Sprint-2-Retrospective)
