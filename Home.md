@@ -82,4 +82,6 @@ En ligne sur Slack
 
 # Tools
 
+Adobe Photoshop, Android Studio, Firebase, Adobe Illustrator
+
 
