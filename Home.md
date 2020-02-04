@@ -57,6 +57,7 @@ En ligne sur Slack
 ## Sprint 2
 
 * Sprint planning
+
 Sprint goal : US 4 (Localisation), US5 (Option localisation) et US6 (Génerer ticket)
 
 * Scrum
