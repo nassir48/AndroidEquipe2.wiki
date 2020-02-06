@@ -33,6 +33,7 @@ Faire des renseignements au niveau de la direction du Ter
 Le product backlog est plus ou moins complet car il décrit presque toutes les taches des utilisateurs et il est intact pour l'instant
 
 **Burndown chart**
+
 ![](https://github.com/Rjal95/mobiledev/blob/master/bdcsprint2.png)
 
 **Statistics de GitHub**
