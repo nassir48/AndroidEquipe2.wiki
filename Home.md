@@ -77,11 +77,16 @@ En ligne sur Slack
 ## Sprint 3
 
 * Sprint planning
-Sprint goal:US3
+
+Sprint goal:US3(Methode de payement) US4:(Localisation) US8:(Verification)
 
 * Scrum
+
+En ligne sur Slack
+
 * Sprint demo - video and apk (or equivalent)
 * Spring retrospective
+
 
 # Final presentation
 
