@@ -1,6 +1,8 @@
 **Sprint goal :** 
 
- US 4 (Localisation), US5 (Option localisation) et US6 (Générer ticket)**US implantées :** 
+ US 4 (Localisation), US5 (Option localisation) et US6 (Générer ticket)
+
+**US implantées :** US5, US6
 
 **Nombre de US implantées versus planifiées :** 
 
