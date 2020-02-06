@@ -77,6 +77,8 @@ En ligne sur Slack
 ## Sprint 3
 
 * Sprint planning
+Sprint goal:US3
+
 * Scrum
 * Sprint demo - video and apk (or equivalent)
 * Spring retrospective
