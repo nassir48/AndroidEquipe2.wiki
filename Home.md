@@ -87,6 +87,8 @@ En ligne sur Slack
 * Sprint demo - video and apk (or equivalent)
 * Spring retrospective
 
+[ici](https://github.com/nassir48/AndroidEquipe2/wiki/Sprint-3-Retrospective)
+
 
 # Final presentation
 
