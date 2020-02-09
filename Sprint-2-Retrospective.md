@@ -26,7 +26,7 @@ Codage
 
 Multiplier les rencontres physiques
 
-Faire des renseignements au niveau de la direction du Ter
+Se renseigner au niveau de la direction du Ter
 
 **Qualité et évolution du Product Backlog**
 
