@@ -85,7 +85,10 @@ Sprint goal:US3(Methode de payement) US4:(Localisation) US8:(Verification)
 En ligne sur Slack
 
 * Sprint demo - video and apk (or equivalent)
-* Spring retrospective
+
+[Video](https://youtu.be/EGQlZ3OP-4M)
+
+* Spring 3 retrospective
 
 [ici](https://github.com/nassir48/AndroidEquipe2/wiki/Sprint-3-Retrospective)
 
