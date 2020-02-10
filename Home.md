@@ -88,7 +88,7 @@ En ligne sur Slack
 
 [APK](https://github.com/nassir48/GoByTER/blob/master/app-debug.apk)
 
-[Video](https://youtu.be/EGQlZ3OP-4M)
+[Video](https://youtu.be/Ah2tk8p6gKE)
 
 * Spring 3 retrospective
 
