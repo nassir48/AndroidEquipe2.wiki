@@ -86,7 +86,7 @@ En ligne sur Slack
 
 * Sprint demo - video and apk (or equivalent)
 
-[APK](https://github.com/nassir48/GoByTER/blob/master/app-debug.apk)
+[APK](https://github.com/Amadou93/Equipe2/blob/master/app-debug.apk)
 
 [Video](https://youtu.be/Ah2tk8p6gKE)
 
