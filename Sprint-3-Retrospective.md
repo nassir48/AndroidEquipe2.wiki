@@ -4,10 +4,10 @@ Sprint goal:US3(Methode de payement) US4:(Localisation) US8:(Verification)
 
 **US implantées :**
 
-
+US4:(Localisation) US8:(Verification)
 
 **Nombre de US implantées versus planifiées :** 
-
+2/3
 
 
 **Quels sont les problèmes rencontres par l’équipe ?**
