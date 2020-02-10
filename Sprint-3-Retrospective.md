@@ -35,6 +35,8 @@ Le product backlog est plus ou moins complet car il décrit presque toutes les t
 
 **Burndown chart**
 
+![](https://github.com/Rjal95/mobiledev/blob/master/bdcsprint3.png)
+
 **Statistics de GitHub**
 
 ![](https://github.com/nassir48/GoByTER/blob/master/stat.PNG)
