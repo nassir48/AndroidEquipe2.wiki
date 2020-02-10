@@ -86,6 +86,8 @@ En ligne sur Slack
 
 * Sprint demo - video and apk (or equivalent)
 
+[APK](https://github.com/nassir48/GoByTER/blob/master/app-debug.apk)
+
 [Video](https://youtu.be/EGQlZ3OP-4M)
 
 * Spring 3 retrospective
